@@ -136,6 +136,7 @@ Awesome-GPU
 - [**Open|SpeedShop**](https://openspeedshop.org/)
 - [**HPCToolkit**](http://hpctoolkit.org/)
 - [**Ingero**](https://github.com/ingero-io/ingero) - eBPF-based GPU causal observability agent. Traces CUDA Runtime/Driver APIs via uprobes and host kernel events to build causal chains explaining GPU latency. <2% overhead, production-safe.
+- [**gpu-llm-speed**](https://github.com/DanielChernov7/gpu-llm-speed) - Open-source Ollama tokens/s benchmark dataset and script comparing Llama 3.1 8B and Qwen 2.5 14B on RTX 4000 Ada and L4 cloud GPUs.
 - [**NVIDIA Nsight Systems**](https://developer.nvidia.com/nsight-systems)
 - [**NVIDIA Nsight Compute**](https://developer.nvidia.com/nsight-compute)
 - [**SASSI**](https://github.com/NVlabs/SASSI/blob/master/doc/SASSI-Tutorial-Micro2015.pptx)
